@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T09:45:00.000Z",
+  "source": {
+    "id": "anime-commons",
+    "name": "Anime & Manga Commons",
+    "description": "Individually verified community artwork with source and licence attribution."
+  },
+  "count": 4,
+  "thumbnailService": "Wikimedia Commons thumbnail URLs; original files load only on preview/download.",
+  "wallpapers": [
+    {
+      "id": "anime-portrait-publicdomainq",
+      "title": "Anime Portrait — Public Domain",
+      "category": "Anime Portraits",
+      "filename": "Anime_girl_publicdomainq.png",
+      "format": "png",
+      "bytes": 215000,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Anime_girl_publicdomainq.png",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Anime_girl_publicdomainq.png/500px-Anime_girl_publicdomainq.png",
+      "tags": [
+        "anime",
+        "portrait",
+        "mobile",
+        "cc0"
+      ],
+      "artist": "oksmith",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anime_girl_publicdomainq.png",
+      "attribution": "Anime girl publicdomainq.png — oksmith / Open Clipart Library — CC0 1.0",
+      "orientation": "portrait"
+    },
+    {
+      "id": "anime-freehand-sketch-nina",
+      "title": "Anime Sketch — Nina",
+      "category": "Anime Artwork",
+      "filename": "Anime_pictures_freehand_ART_by_Nina.jpg",
+      "format": "jpg",
+      "bytes": 3480000,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Anime_pictures_freehand_ART_by_Nina.jpg",
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Anime_pictures_freehand_ART_by_Nina.jpg/960px-Anime_pictures_freehand_ART_by_Nina.jpg",
+      "tags": [
+        "anime",
+        "sketch",
+        "illustration",
+        "artist-work"
+      ],
+      "artist": "AnimeNina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anime_pictures_freehand_ART_by_Nina.jpg",
+      "attribution": "Anime pictures freehand ART by Nina — AnimeNina — CC BY-SA 4.0",
+      "orientation": "landscape"
+    },
+    {
+      "id": "manga-portrait-sandra-hoefer",
+      "title": "Laughing Manga Portrait",
+      "category": "Manga Artwork",
+      "filename": "Lachendes_Manga-Mädchen.jpg",
+      "format": "jpg",
+      "bytes": 455000,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Lachendes_Manga-M%C3%A4dchen.jpg",
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Lachendes_Manga-M%C3%A4dchen.jpg/500px-Lachendes_Manga-M%C3%A4dchen.jpg",
+      "tags": [
+        "manga",
+        "portrait",
+        "illustration",
+        "cc-by-sa"
+      ],
+      "artist": "Sandra Höfer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lachendes_Manga-M%C3%A4dchen.jpg",
+      "attribution": "Lachendes Manga-Mädchen — Sandra Höfer — CC BY-SA 3.0",
+      "orientation": "portrait"
+    },
+    {
+      "id": "anime-skies-overload-mendhak",
+      "title": "Anime Skies Overload",
+      "category": "Anime Landscapes",
+      "filename": "Anime_Skies_Overload_-_Flickr_-_mendhak.jpg",
+      "format": "jpg",
+      "bytes": 12000000,
+      "fullUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anime_Skies_Overload_-_Flickr_-_mendhak.jpg",
+      "thumbnailUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anime_Skies_Overload_-_Flickr_-_mendhak.jpg?width=480",
+      "tags": [
+        "anime-landscape",
+        "cinematic-sky",
+        "clouds",
+        "landscape",
+        "cc-by-sa"
+      ],
+      "artist": "mendhak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anime_Skies_Overload_-_Flickr_-_mendhak.jpg",
+      "attribution": "Anime Skies Overload — mendhak — CC BY-SA 4.0",
+      "orientation": "landscape"
+    }
+  ]
+}
