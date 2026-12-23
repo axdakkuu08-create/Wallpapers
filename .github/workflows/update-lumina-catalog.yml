@@ -74,6 +74,14 @@ jobs:
             })
             .sort((a, b) => a.path.localeCompare(b.path, undefined, { numeric: true }));
 
+          const categoryFor = (path) => {
+            const name = path.toLowerCase();
+            if (/anime-night-sky|stars-night-sky-anime|anime-4k-stars/.test(name)) return "Anime Landscapes";
+            if (/musashi|kojiro|vagabond|vinland-saga|thorfinn|gatsu|seinen-big-3/.test(name)) return "Manga";
+            if (/anime|ghibli|subaru/.test(name)) return "Anime";
+            return "Collection";
+          };
+
           const wallpapers = files.map((file, index) => {
             const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
             const fullUrl = `https://raw.githubusercontent.com/${repo}/main/${encodedPath}`;
@@ -81,7 +89,7 @@ jobs:
             return {
               id,
               title: `Wallpaper ${String(index + 1).padStart(3, "0")}`,
-              category: "Collection",
+              category: categoryFor(file.path),
               filename: file.path,
               format: file.path.split(".").pop().toLowerCase(),
               bytes: file.size,
