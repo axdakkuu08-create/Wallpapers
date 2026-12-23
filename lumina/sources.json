@@ -15,9 +15,9 @@
       "id": "anime-commons",
       "name": "Anime & Manga Commons",
       "repository": "axdakkuu08-create/Wallpapers",
-      "branch": "feat/lumina-anime-expansion",
+      "branch": "lumina-catalog",
       "manifestPath": "lumina/anime/catalog.json",
-      "manifestUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/feat/lumina-anime-expansion/lumina/anime/catalog.json",
+      "manifestUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/lumina-catalog/lumina/anime/catalog.json",
       "enabled": true
     }
   ]
