@@ -6,7 +6,7 @@
     "name": "Anime & Manga Commons",
     "description": "Individually verified community artwork with source and licence attribution."
   },
-  "count": 2,
+  "count": 3,
   "thumbnailService": "Wikimedia Commons thumbnail URLs; original files load only on preview/download.",
   "wallpapers": [
     {
@@ -52,6 +52,28 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Anime_pictures_freehand_ART_by_Nina.jpg",
       "attribution": "Anime pictures freehand ART by Nina — AnimeNina — CC BY-SA 4.0",
       "orientation": "landscape"
+    },
+    {
+      "id": "manga-portrait-sandra-hoefer",
+      "title": "Laughing Manga Portrait",
+      "category": "Manga Artwork",
+      "filename": "Lachendes_Manga-Mädchen.jpg",
+      "format": "jpg",
+      "bytes": 455000,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Lachendes_Manga-M%C3%A4dchen.jpg",
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Lachendes_Manga-M%C3%A4dchen.jpg/500px-Lachendes_Manga-M%C3%A4dchen.jpg",
+      "tags": [
+        "manga",
+        "portrait",
+        "illustration",
+        "cc-by-sa"
+      ],
+      "artist": "Sandra Höfer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lachendes_Manga-M%C3%A4dchen.jpg",
+      "attribution": "Lachendes Manga-Mädchen — Sandra Höfer — CC BY-SA 3.0",
+      "orientation": "portrait"
     }
   ]
 }
