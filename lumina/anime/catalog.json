@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T09:45:00.000Z",
+  "generatedAt": "2026-12-23T10:10:00.000Z",
   "source": {
     "id": "anime-commons",
     "name": "Anime & Manga Commons",
-    "description": "Individually verified community artwork with source and licence attribution."
+    "description": "Individually verified Wikimedia Commons and creator-published artwork with per-image source and licence attribution. Remote originals; thumbnails load first."
   },
-  "count": 4,
+  "count": 13,
   "thumbnailService": "Wikimedia Commons thumbnail URLs; original files load only on preview/download.",
   "wallpapers": [
     {
@@ -97,6 +97,209 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Anime_Skies_Overload_-_Flickr_-_mendhak.jpg",
       "attribution": "Anime Skies Overload — mendhak — CC BY-SA 4.0",
       "orientation": "landscape"
+    },
+    {
+      "id": "anime-landscape-on-the-edge-niabot",
+      "title": "On the Edge — Anime Landscape",
+      "category": "Anime Landscapes",
+      "filename": "On_the_edge_-_free_world_version.jpg",
+      "format": "jpg",
+      "bytes": 0,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/On_the_edge_-_free_world_version.jpg",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/On_the_edge_-_free_world_version.jpg/960px-On_the_edge_-_free_world_version.jpg",
+      "tags": [
+        "anime",
+        "landscape",
+        "cinematic",
+        "figure",
+        "cc-by-sa"
+      ],
+      "artist": "Niabot",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:On_the_edge_-_free_world_version.jpg",
+      "attribution": "On the edge — Niabot — CC BY-SA 3.0",
+      "orientation": "landscape"
+    },
+    {
+      "id": "anime-painting-accord14",
+      "title": "Anime Painting",
+      "category": "Anime Artwork",
+      "filename": "Anime_Painting.jpg",
+      "format": "jpg",
+      "bytes": 438422,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Anime_Painting.jpg",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Anime_Painting.jpg/960px-Anime_Painting.jpg",
+      "tags": [
+        "anime",
+        "manga-style",
+        "painting",
+        "landscape",
+        "cc-by-sa"
+      ],
+      "artist": "Accord14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anime_Painting.jpg",
+      "attribution": "Anime Painting — Accord14 — CC BY-SA 4.0",
+      "orientation": "landscape"
+    },
+    {
+      "id": "anime-blue1234-hoshinoaomi03",
+      "title": "Blue — Original Anime Illustration",
+      "category": "Anime Artwork",
+      "filename": "Blue1234.jpg",
+      "format": "jpg",
+      "bytes": 678954,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Blue1234.jpg",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Blue1234.jpg/960px-Blue1234.jpg",
+      "tags": [
+        "anime",
+        "original-art",
+        "digital-painting",
+        "cc-by-sa"
+      ],
+      "artist": "HoshinoAomi03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Blue1234.jpg",
+      "attribution": "Blue1234 — HoshinoAomi03 — CC BY-SA 4.0",
+      "orientation": "square"
+    },
+    {
+      "id": "anime-kimono-hanafuda-raimii",
+      "title": "Kimono & Hanafuda",
+      "category": "Anime Portraits",
+      "filename": "A_girl_in_kimono_playing_hanafuda.webp",
+      "format": "webp",
+      "bytes": 563236,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/A_girl_in_kimono_playing_hanafuda_%28Japanese_playing_cards%29.webp",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/A_girl_in_kimono_playing_hanafuda_%28Japanese_playing_cards%29.webp/960px-A_girl_in_kimono_playing_hanafuda_%28Japanese_playing_cards%29.webp",
+      "tags": [
+        "anime",
+        "kimono",
+        "hanafuda",
+        "illustration",
+        "cc-by"
+      ],
+      "artist": "らいみぃ",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_girl_in_kimono_playing_hanafuda_(Japanese_playing_cards).webp",
+      "attribution": "A girl in kimono playing hanafuda — らいみぃ — CC BY 3.0",
+      "orientation": "square"
+    },
+    {
+      "id": "manga-drafting-raimii",
+      "title": "Anime Illustration — Drafting Study",
+      "category": "Manga Artwork",
+      "filename": "Drafting_of_anime_illustrations.webp",
+      "format": "webp",
+      "bytes": 505574,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Drafting_of_anime_illustrations.webp",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Drafting_of_anime_illustrations.webp/960px-Drafting_of_anime_illustrations.webp",
+      "tags": [
+        "manga",
+        "anime",
+        "line-art",
+        "process",
+        "cc-by"
+      ],
+      "artist": "らいみぃ",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Drafting_of_anime_illustrations.webp",
+      "attribution": "Drafting of anime illustrations — らいみぃ — CC BY 3.0",
+      "orientation": "square"
+    },
+    {
+      "id": "anime-selfportrait-vulcansphere",
+      "title": "Anime Self-Portrait — Alter",
+      "category": "Anime Portraits",
+      "filename": "VulcanSphere_Alter_Anime-style_Self-portrait.webp",
+      "format": "webp",
+      "bytes": 3128018,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/VulcanSphere_Alter_Anime-style_Self-portrait_%28AnimagineXL_4.0_%2B_Flux.1_Kontext%29.webp",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/VulcanSphere_Alter_Anime-style_Self-portrait_%28AnimagineXL_4.0_%2B_Flux.1_Kontext%29.webp/960px-VulcanSphere_Alter_Anime-style_Self-portrait_%28AnimagineXL_4.0_%2B_Flux.1_Kontext%29.webp",
+      "tags": [
+        "anime",
+        "self-portrait",
+        "digital-art",
+        "portrait",
+        "cc-by"
+      ],
+      "artist": "VulcanSphere",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:VulcanSphere_Alter_Anime-style_Self-portrait_(AnimagineXL_4.0_%2B_Flux.1_Kontext).webp",
+      "attribution": "Anime-style self-portrait — VulcanSphere — CC BY 4.0",
+      "orientation": "portrait"
+    },
+    {
+      "id": "anime-artbreeder-portraits",
+      "title": "Anime-Style Character Portraits",
+      "category": "Anime Portraits",
+      "filename": "Artbreeder_example_anime_portraits.jpg",
+      "format": "jpg",
+      "bytes": 760388,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Artbreeder_example_anime_portraits.jpg",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Artbreeder_example_anime_portraits.jpg/960px-Artbreeder_example_anime_portraits.jpg",
+      "tags": [
+        "anime",
+        "character-art",
+        "portraits",
+        "public-domain"
+      ],
+      "artist": "Artbreeder",
+      "license": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Artbreeder_example_anime_portraits.jpg",
+      "attribution": "Anime-style character portraits — Artbreeder — Public domain",
+      "orientation": "landscape"
+    },
+    {
+      "id": "anime-gray-wolf-girl-nradiowave",
+      "title": "Gray-Haired Wolf Girl",
+      "category": "Anime Portraits",
+      "filename": "Gray-Haired_Wolf_Girl_with_Collar.jpg",
+      "format": "jpg",
+      "bytes": 132310,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Gray-Haired_Wolf_Girl_with_Collar.jpg",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Gray-Haired_Wolf_Girl_with_Collar.jpg/960px-Gray-Haired_Wolf_Girl_with_Collar.jpg",
+      "tags": [
+        "anime",
+        "original-character",
+        "portrait",
+        "cc-by"
+      ],
+      "artist": "nradiowave",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gray-Haired_Wolf_Girl_with_Collar.jpg",
+      "attribution": "Gray-Haired Wolf Girl with Collar — nradiowave — CC BY 3.0",
+      "orientation": "square"
+    },
+    {
+      "id": "manga-lineart-laetisansfin",
+      "title": "Manga Portrait — Line Art",
+      "category": "Manga Artwork",
+      "filename": "Lineart_du_portrait_Manga_de_Stephane_Belgrand_Rousson.jpg",
+      "format": "jpg",
+      "bytes": 2974513,
+      "fullUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Lineart_du_portrait_Manga_de_Stephane_Belgrand_Rousson.jpg",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lineart_du_portrait_Manga_de_Stephane_Belgrand_Rousson.jpg/960px-Lineart_du_portrait_Manga_de_Stephane_Belgrand_Rousson.jpg",
+      "tags": [
+        "manga",
+        "portrait",
+        "line-art",
+        "artist-work",
+        "cc-by-sa"
+      ],
+      "artist": "LaetiSansFin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lineart_du_portrait_Manga_de_Stephane_Belgrand_Rousson.jpg",
+      "attribution": "Lineart du portrait Manga — LaetiSansFin — CC BY-SA 4.0",
+      "orientation": "portrait"
     }
   ]
 }
