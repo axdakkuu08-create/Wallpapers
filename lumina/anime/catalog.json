@@ -6,7 +6,7 @@
     "name": "Anime & Manga Commons",
     "description": "Individually verified community artwork with source and licence attribution."
   },
-  "count": 3,
+  "count": 4,
   "thumbnailService": "Wikimedia Commons thumbnail URLs; original files load only on preview/download.",
   "wallpapers": [
     {
@@ -74,6 +74,29 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Lachendes_Manga-M%C3%A4dchen.jpg",
       "attribution": "Lachendes Manga-Mädchen — Sandra Höfer — CC BY-SA 3.0",
       "orientation": "portrait"
+    },
+    {
+      "id": "anime-skies-overload-mendhak",
+      "title": "Anime Skies Overload",
+      "category": "Anime Landscapes",
+      "filename": "Anime_Skies_Overload_-_Flickr_-_mendhak.jpg",
+      "format": "jpg",
+      "bytes": 12000000,
+      "fullUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anime_Skies_Overload_-_Flickr_-_mendhak.jpg",
+      "thumbnailUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anime_Skies_Overload_-_Flickr_-_mendhak.jpg?width=480",
+      "tags": [
+        "anime-landscape",
+        "cinematic-sky",
+        "clouds",
+        "landscape",
+        "cc-by-sa"
+      ],
+      "artist": "mendhak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anime_Skies_Overload_-_Flickr_-_mendhak.jpg",
+      "attribution": "Anime Skies Overload — mendhak — CC BY-SA 4.0",
+      "orientation": "landscape"
     }
   ]
 }
