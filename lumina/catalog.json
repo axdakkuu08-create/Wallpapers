@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T09:27:11.115Z",
+  "generatedAt": "2026-12-23T09:27:27.920Z",
   "source": {
     "repository": "axdakkuu08-create/Wallpapers",
     "branch": "main"
@@ -5264,13 +5264,17 @@
     },
     {
       "id": "gatsu-png",
-      "title": "Wallpaper 526",
-      "category": "Collection",
+      "title": "Guts — Dark Fantasy Manga",
+      "category": "Manga",
       "filename": "gatsu.png",
       "format": "png",
       "bytes": 1602151,
       "fullUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/main/gatsu.png",
-      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fgatsu.png&w=480&output=webp&q=78"
+      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fgatsu.png&w=480&output=webp&q=78",
+      "tags": [
+        "manga",
+        "anime"
+      ]
     },
     {
       "id": "GdErUjnXAAAsR7i-jpg",
@@ -6480,13 +6484,17 @@
     },
     {
       "id": "seinen-big-3-wallpaper-7680x4320-v0-4ioktf8ycvke1-webp",
-      "title": "Wallpaper 646",
-      "category": "Collection",
+      "title": "Seinen Big Three",
+      "category": "Manga",
       "filename": "seinen-big-3-wallpaper-7680x4320-v0-4ioktf8ycvke1.webp",
       "format": "webp",
       "bytes": 11464,
       "fullUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/main/seinen-big-3-wallpaper-7680x4320-v0-4ioktf8ycvke1.webp",
-      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fseinen-big-3-wallpaper-7680x4320-v0-4ioktf8ycvke1.webp&w=480&output=webp&q=78"
+      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fseinen-big-3-wallpaper-7680x4320-v0-4ioktf8ycvke1.webp&w=480&output=webp&q=78",
+      "tags": [
+        "manga",
+        "anime"
+      ]
     },
     {
       "id": "skeleton-using-pc-jpg",
@@ -6694,13 +6702,17 @@
     },
     {
       "id": "thorfinn-minimalist-5120x2880-14847-png",
-      "title": "Wallpaper 667",
-      "category": "Collection",
+      "title": "Thorfinn — Minimalist",
+      "category": "Manga",
       "filename": "thorfinn-minimalist-5120x2880-14847.png",
       "format": "png",
       "bytes": 1537543,
       "fullUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/main/thorfinn-minimalist-5120x2880-14847.png",
-      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fthorfinn-minimalist-5120x2880-14847.png&w=480&output=webp&q=78"
+      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fthorfinn-minimalist-5120x2880-14847.png&w=480&output=webp&q=78",
+      "tags": [
+        "manga",
+        "anime"
+      ]
     },
     {
       "id": "tools-jpg",
@@ -6774,43 +6786,59 @@
     },
     {
       "id": "vinland-saga-5k-5120x2880-14816-jpg",
-      "title": "Wallpaper 675",
-      "category": "Collection",
+      "title": "Vinland Saga — Nordic Artwork",
+      "category": "Manga",
       "filename": "vinland-saga-5k-5120x2880-14816.jpg",
       "format": "jpg",
       "bytes": 1927224,
       "fullUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/main/vinland-saga-5k-5120x2880-14816.jpg",
-      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fvinland-saga-5k-5120x2880-14816.jpg&w=480&output=webp&q=78"
+      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fvinland-saga-5k-5120x2880-14816.jpg&w=480&output=webp&q=78",
+      "tags": [
+        "manga",
+        "anime"
+      ]
     },
     {
       "id": "vinland-saga-5120x2880-14817-jpg",
-      "title": "Wallpaper 676",
-      "category": "Collection",
+      "title": "Vinland Saga — Thorfinn",
+      "category": "Manga",
       "filename": "vinland-saga-5120x2880-14817.jpg",
       "format": "jpg",
       "bytes": 1726123,
       "fullUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/main/vinland-saga-5120x2880-14817.jpg",
-      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fvinland-saga-5120x2880-14817.jpg&w=480&output=webp&q=78"
+      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fvinland-saga-5120x2880-14817.jpg&w=480&output=webp&q=78",
+      "tags": [
+        "manga",
+        "anime"
+      ]
     },
     {
       "id": "vinland-saga-black-5120x2880-14849-jpg",
-      "title": "Wallpaper 677",
-      "category": "Collection",
+      "title": "Vinland Saga — Dark Artwork",
+      "category": "Manga",
       "filename": "vinland-saga-black-5120x2880-14849.jpg",
       "format": "jpg",
       "bytes": 1396084,
       "fullUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/main/vinland-saga-black-5120x2880-14849.jpg",
-      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fvinland-saga-black-5120x2880-14849.jpg&w=480&output=webp&q=78"
+      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fvinland-saga-black-5120x2880-14849.jpg&w=480&output=webp&q=78",
+      "tags": [
+        "manga",
+        "anime"
+      ]
     },
     {
       "id": "vinland-saga-yellow-5120x2880-14818-jpg",
-      "title": "Wallpaper 678",
-      "category": "Collection",
+      "title": "Vinland Saga — Yellow Edition",
+      "category": "Manga",
       "filename": "vinland-saga-yellow-5120x2880-14818.jpg",
       "format": "jpg",
       "bytes": 2619773,
       "fullUrl": "https://raw.githubusercontent.com/axdakkuu08-create/Wallpapers/main/vinland-saga-yellow-5120x2880-14818.jpg",
-      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fvinland-saga-yellow-5120x2880-14818.jpg&w=480&output=webp&q=78"
+      "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Faxdakkuu08-create%2FWallpapers%2Fmain%2Fvinland-saga-yellow-5120x2880-14818.jpg&w=480&output=webp&q=78",
+      "tags": [
+        "manga",
+        "anime"
+      ]
     },
     {
       "id": "Void-Linux-Linux-operating-system-minimalism-2175149-wallhere-com-recolored-png",
